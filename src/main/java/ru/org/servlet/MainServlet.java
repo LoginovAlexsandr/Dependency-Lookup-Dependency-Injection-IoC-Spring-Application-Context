@@ -7,7 +7,6 @@ import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 import ru.org.servlet.config.AppConfig;
-
 import java.io.IOException;
 
 @WebServlet("/posts")
